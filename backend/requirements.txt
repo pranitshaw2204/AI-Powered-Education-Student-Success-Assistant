@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+requests
+pydantic
+numpy
+google-genai
+faiss-cpu
+deepeval
+xgboost
+PyJWT
+passlib[bcrypt]
+cryptography

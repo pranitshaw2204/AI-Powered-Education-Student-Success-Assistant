@@ -1,0 +1,9 @@
+data preprocessing and ingestion
+text chunking and parsing
+embeddings generation
+vector database (FAISS/Pinecone)
+hybrid search (Keyword + Semantic)
+LLM/RAG (Prompt engineering)
+guardrails and validation
+APIs (FastAPI)
+Feedback Loop and Continuous Learning

@@ -1,0 +1,75 @@
+Goal: Evaluate the completeness, technical depth, innovation, and impact of the solution.
+
+Format: 
+Evaluation Criteria
+What We Look For (2 points)
+How We Evaluate (2 points)
+
+1. Functional Correctness &
+Deliverables
+• Completeness of solution and alignment with objectives.
+• All required features implemented and working end-to-end.
+• Validate end-to-end workflow with test cases and real scenarios.
+• Check stability, reliability and accuracy of outputs.
+
+2. Architecture &
+Design Decisions
+• Quality of system architecture and workflow.
+• Modularity, maintainability and scalability considerations.
+• Review architecture diagrams and component design.
+• Assess design choices and their justifications.
+3. LLM Selection
+• Choice of LLM and rationale behind selection.
+• Model capability vs. cost and context window utilization.
+• Evaluate suitability for task requirements.
+• Compare performance and cost trade-offs.
+4. Embedding Model
+Evaluation
+• Embedding model selection and justification.
+• Impact on retrieval quality and semantic search.
+• Measure retrieval accuracy and relevance.
+• Analyze embedding dimensionality and efficiency.
+5. Retrieval & RAG
+Strategy
+• Chunking strategy, retrieval method and Top-K configuration.
+• Context construction and RAG pipeline effectiveness.
+• Evaluate retrieval quality and context relevance.
+• Test across diverse queries and edge cases.
+6. Accuracy & Quality
+Evaluation
+• Groundedness, relevance, completeness of responses.
+• Hallucination rate and overall answer quality.
+• Use metrics (e.g., RAGAS, DeepEval) and benchmark datasets.
+• Human evaluation for quality and usefulness.
+7. Agent Design &
+Orchestration
+• Agent architecture, tools, and workflow design.
+• Multi-agent collaboration and error handling.
+• Assess agent reasoning, planning and tool usage.
+• Validate agent-to-agent communication and recovery.
+8. Security & Compliance
+• Input validation, access control and prompt injection protection.
+• Handling of sensitive data and compliance practices.
+• Review security measures and data privacy controls.
+• Validate adherence to compliance and policy requirements.
+9. User Experience
+• Quality and readability of responses.
+• Ease of use, consistency and transparency.
+• Evaluate UI/UX (if applicable) and interaction flow.
+• Collect user feedback and satisfaction scores.
+10. Innovation & Optimization
+• Novel ideas, optimization techniques and enhancements.
+• Cost reduction and efficiency improvements.
+• Assess uniqueness and impact of innovations.
+• Evaluate performance and cost optimizations.
+11. Presentation & Documentation
+• Clarity and completeness of documentation.
+• Quality of presentation and demo.
+• Review README, code comments and docs.
+• Assess presentation structure, demo quality and Q&A.
+12. Testing &
+Robustness
+• Test coverage, edge cases and failure handling.
+• System reliability and fault tolerance.
+• Validate test cases, error handling and recovery.
+• Check robustness under different scenarios and loads.

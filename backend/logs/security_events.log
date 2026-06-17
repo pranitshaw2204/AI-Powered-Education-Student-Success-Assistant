@@ -1,0 +1,87 @@
+{"time": "2026-06-16 21:36:32,346", "level": "INFO", "event": "[Auth] Successful login for 'admin' from IP: 127.0.0.1"}
+{"time": "2026-06-16 21:39:02,211", "level": "INFO", "event": "[Auth] Successful login for 'admin' from IP: 127.0.0.1"}
+{"time": "2026-06-16 21:48:53,944", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/settings took 10.41s"}
+{"time": "2026-06-16 21:49:04,813", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 3.34s"}
+{"time": "2026-06-16 21:49:07,049", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 3.48s"}
+{"time": "2026-06-16 21:49:08,696", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 3.72s"}
+{"time": "2026-06-16 21:49:08,922", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 4.10s"}
+{"time": "2026-06-16 21:49:09,103", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 3.78s"}
+{"time": "2026-06-16 21:49:09,413", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 4.25s"}
+{"time": "2026-06-16 21:49:13,304", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 3.07s"}
+{"time": "2026-06-16 21:49:17,548", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/recommend took 3.91s"}
+{"time": "2026-06-16 21:54:44,038", "level": "INFO", "event": "[Auth] Successful login for 'admin' from IP: 127.0.0.1"}
+{"time": "2026-06-16 23:49:21,191", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 3.69s"}
+{"time": "2026-06-16 23:49:23,079", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 5.84s"}
+{"time": "2026-06-16 23:49:48,710", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/recommend took 7.16s"}
+{"time": "2026-06-16 23:49:51,108", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/recommend took 6.07s"}
+{"time": "2026-06-16 23:56:52,728", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 2.72s"}
+{"time": "2026-06-16 23:57:35,283", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/recommend took 37.90s"}
+{"time": "2026-06-17 00:01:22,713", "level": "INFO", "event": "[Auth] Successful login for 'admin' from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:01:30,666", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/recommend took 34.59s"}
+{"time": "2026-06-17 00:01:47,046", "level": "INFO", "event": "[Auth] Successful login for 'STU_MAT_0' from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:01:54,119", "level": "INFO", "event": "[Export] Data export executed by STU_MAT_0 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:06:14,566", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_MAT_0 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:06:14,573", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_MAT_0 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:06:36,412", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/chat took 11.34s"}
+{"time": "2026-06-17 00:07:25,343", "level": "INFO", "event": "[Auth] Successful login for 'STU_POR_255' from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:07:25,390", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:07:25,395", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:08:32,407", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/chat took 10.39s"}
+{"time": "2026-06-17 00:09:07,448", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/chat took 8.02s"}
+{"time": "2026-06-17 00:09:48,458", "level": "INFO", "event": "[Account] Password changed for STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:09:49,531", "level": "INFO", "event": "[Account] Password changed for STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:10:16,175", "level": "INFO", "event": "[Auth] Successful login for 'STU_POR_255' from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:10:16,226", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:10:16,233", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:10:42,209", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:10:42,211", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:10:58,879", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:10:58,886", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:11:10,622", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:11:10,625", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:11:19,135", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:11:19,158", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_255 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:11:32,891", "level": "INFO", "event": "[Auth] Successful login for 'admin' from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:13:43,426", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/recommend took 5.45s"}
+{"time": "2026-06-17 00:14:13,879", "level": "INFO", "event": "[Account] New user created: tanu with role admin by admin"}
+{"time": "2026-06-17 00:14:30,095", "level": "INFO", "event": "[Auth] Successful login for 'tanu' from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:14:49,216", "level": "INFO", "event": "[Auth] Successful login for 'admin' from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:14:55,186", "level": "WARNING", "event": "[Account] User deleted: tanu by admin"}
+{"time": "2026-06-17 00:14:59,927", "level": "WARNING", "event": "[Account] User deleted: tanu by admin"}
+{"time": "2026-06-17 00:15:13,512", "level": "WARNING", "event": "[Auth] Failed login attempt for 'tanu' from IP: 127.0.0.1, UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"}
+{"time": "2026-06-17 00:15:47,448", "level": "INFO", "event": "[Auth] Successful login for 'admin' from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:24:50,835", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 3.43s"}
+{"time": "2026-06-17 00:24:56,594", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/recommend took 5.74s"}
+{"time": "2026-06-17 00:25:27,599", "level": "INFO", "event": "[Auth] Successful login for 'STU_MAT_1' from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:25:27,657", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_MAT_1 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:25:27,660", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_MAT_1 from IP: 127.0.0.1"}
+{"time": "2026-06-17 00:25:38,350", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/chat took 2.25s"}
+{"time": "2026-06-17 00:27:44,199", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_MAT_1 from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:46:58,585", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_MAT_1 from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:46:58,590", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_MAT_1 from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:47:47,495", "level": "INFO", "event": "[Auth] Successful login for 'STU_POR_20' from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:47:47,699", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_20 from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:47:47,726", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_20 from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:49:40,489", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_20 from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:49:40,498", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_20 from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:49:48,415", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_20 from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:49:48,428", "level": "WARNING", "event": "[AuthZ] Failed admin authorization attempt by STU_POR_20 from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:50:45,254", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/chat took 14.12s"}
+{"time": "2026-06-17 09:51:58,080", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/chat took 8.09s"}
+{"time": "2026-06-17 09:52:20,137", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/chat took 2.76s"}
+{"time": "2026-06-17 09:52:49,607", "level": "INFO", "event": "[Export] Data export executed by STU_POR_20 from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:53:15,450", "level": "INFO", "event": "[Auth] Successful login for 'admin' from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:54:06,141", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 2.72s"}
+{"time": "2026-06-17 09:54:18,209", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 2.54s"}
+{"time": "2026-06-17 09:54:46,975", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 2.75s"}
+{"time": "2026-06-17 09:54:55,784", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/recommend took 8.48s"}
+{"time": "2026-06-17 09:55:17,848", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/feedback took 5.48s"}
+{"time": "2026-06-17 09:59:24,049", "level": "INFO", "event": "[Auth] Successful login for 'admin' from IP: 127.0.0.1"}
+{"time": "2026-06-17 09:59:39,316", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 2.73s"}
+{"time": "2026-06-17 09:59:43,712", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/recommend took 4.38s"}
+{"time": "2026-06-17 10:04:32,075", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 3.31s"}
+{"time": "2026-06-17 10:04:32,783", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 4.40s"}
+{"time": "2026-06-17 10:13:27,174", "level": "INFO", "event": "[Auth] Successful login for 'admin' from IP: 127.0.0.1"}
+{"time": "2026-06-17 10:13:37,953", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 4.40s"}
+{"time": "2026-06-17 10:13:38,011", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 5.91s"}
+{"time": "2026-06-17 10:14:06,773", "level": "WARNING", "event": "[Telemetry] Slow endpoint: POST /api/search took 2.78s"}
